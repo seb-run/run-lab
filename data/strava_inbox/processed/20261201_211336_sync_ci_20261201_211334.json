@@ -1,0 +1,376 @@
+{
+ "activities": [
+  {
+   "id": "21194316945",
+   "name": "Course à pied en soirée",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-01T19:13:01",
+   "summary": {
+    "distance": 27009.0,
+    "moving_time": 7697,
+    "elapsed_time": 10032,
+    "elevation_gain": 171.0,
+    "avg_speed": 3.509,
+    "max_speed": 5.76,
+    "avg_cadence": 89.2,
+    "relative_effort": 294.0,
+    "total_calories": 2011.0,
+    "kudos_count": 0,
+    "achievement_count": 12,
+    "pr_count": 6
+   },
+   "performance": {
+    "average_heartrate": 160.5,
+    "max_heartrate": 189.0,
+    "average_watts": 393.4,
+    "laps": [
+     {
+      "elapsed_time": 303,
+      "moving_time": 303,
+      "distance": 1000.0,
+      "avg_hr": 136.6,
+      "avg_cadence": 179,
+      "avg_watts": 407.6
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 300,
+      "distance": 1000.0,
+      "avg_hr": 151.4,
+      "avg_cadence": 178,
+      "avg_watts": 386.5
+     },
+     {
+      "elapsed_time": 307,
+      "moving_time": 299,
+      "distance": 1000.0,
+      "avg_hr": 157.6,
+      "avg_cadence": 178,
+      "avg_watts": 415.8
+     },
+     {
+      "elapsed_time": 295,
+      "moving_time": 295,
+      "distance": 1000.0,
+      "avg_hr": 159.1,
+      "avg_cadence": 178,
+      "avg_watts": 388.6
+     },
+     {
+      "elapsed_time": 324,
+      "moving_time": 287,
+      "distance": 1000.0,
+      "avg_hr": 156.0,
+      "avg_cadence": 177,
+      "avg_watts": 384.2
+     },
+     {
+      "elapsed_time": 298,
+      "moving_time": 287,
+      "distance": 1000.0,
+      "avg_hr": 151.7,
+      "avg_cadence": 175,
+      "avg_watts": 366.8
+     },
+     {
+      "elapsed_time": 294,
+      "moving_time": 294,
+      "distance": 1000.0,
+      "avg_hr": 162.5,
+      "avg_cadence": 175,
+      "avg_watts": 389.2
+     },
+     {
+      "elapsed_time": 1313,
+      "moving_time": 336,
+      "distance": 1000.0,
+      "avg_hr": 139.6,
+      "avg_cadence": 181,
+      "avg_watts": 377.5
+     },
+     {
+      "elapsed_time": 322,
+      "moving_time": 323,
+      "distance": 1000.0,
+      "avg_hr": 147.5,
+      "avg_cadence": 182,
+      "avg_watts": 351.6
+     },
+     {
+      "elapsed_time": 1168,
+      "moving_time": 384,
+      "distance": 1000.0,
+      "avg_hr": 151.5,
+      "avg_cadence": 174,
+      "avg_watts": 337.4
+     },
+     {
+      "elapsed_time": 33,
+      "moving_time": 34,
+      "distance": 105.82,
+      "avg_hr": 135.7,
+      "avg_cadence": 179,
+      "avg_watts": 353.8
+     },
+     {
+      "elapsed_time": 179,
+      "moving_time": 179,
+      "distance": 800.0,
+      "avg_hr": 168.0,
+      "avg_cadence": 180,
+      "avg_watts": 476.9
+     },
+     {
+      "elapsed_time": 60,
+      "moving_time": 60,
+      "distance": 200.0,
+      "avg_hr": 167.4,
+      "avg_cadence": 172,
+      "avg_watts": 395.1
+     },
+     {
+      "elapsed_time": 177,
+      "moving_time": 177,
+      "distance": 800.0,
+      "avg_hr": 176.5,
+      "avg_cadence": 179,
+      "avg_watts": 461.1
+     },
+     {
+      "elapsed_time": 69,
+      "moving_time": 69,
+      "distance": 200.0,
+      "avg_hr": 170.3,
+      "avg_cadence": 173,
+      "avg_watts": 316.9
+     },
+     {
+      "elapsed_time": 175,
+      "moving_time": 175,
+      "distance": 800.0,
+      "avg_hr": 178.9,
+      "avg_cadence": 178,
+      "avg_watts": 474.5
+     },
+     {
+      "elapsed_time": 71,
+      "moving_time": 71,
+      "distance": 200.0,
+      "avg_hr": 167.5,
+      "avg_cadence": 168,
+      "avg_watts": 332.4
+     },
+     {
+      "elapsed_time": 177,
+      "moving_time": 177,
+      "distance": 800.0,
+      "avg_hr": 177.8,
+      "avg_cadence": 178,
+      "avg_watts": 462.4
+     },
+     {
+      "elapsed_time": 74,
+      "moving_time": 74,
+      "distance": 200.0,
+      "avg_hr": 166.2,
+      "avg_cadence": 169,
+      "avg_watts": 312.1
+     },
+     {
+      "elapsed_time": 173,
+      "moving_time": 173,
+      "distance": 800.0,
+      "avg_hr": 177.6,
+      "avg_cadence": 179,
+      "avg_watts": 481.1
+     },
+     {
+      "elapsed_time": 71,
+      "moving_time": 71,
+      "distance": 200.0,
+      "avg_hr": 167.3,
+      "avg_cadence": 169,
+      "avg_watts": 319.9
+     },
+     {
+      "elapsed_time": 177,
+      "moving_time": 177,
+      "distance": 800.0,
+      "avg_hr": 177.6,
+      "avg_cadence": 179,
+      "avg_watts": 467.8
+     },
+     {
+      "elapsed_time": 73,
+      "moving_time": 73,
+      "distance": 200.0,
+      "avg_hr": 167.8,
+      "avg_cadence": 171,
+      "avg_watts": 320.9
+     },
+     {
+      "elapsed_time": 77,
+      "moving_time": 77,
+      "distance": 400.0,
+      "avg_hr": 179.5,
+      "avg_cadence": 185,
+      "avg_watts": 511.3
+     },
+     {
+      "elapsed_time": 74,
+      "moving_time": 74,
+      "distance": 200.0,
+      "avg_hr": 169.6,
+      "avg_cadence": 170,
+      "avg_watts": 319.9
+     },
+     {
+      "elapsed_time": 77,
+      "moving_time": 77,
+      "distance": 400.0,
+      "avg_hr": 179.6,
+      "avg_cadence": 185,
+      "avg_watts": 502.0
+     },
+     {
+      "elapsed_time": 77,
+      "moving_time": 77,
+      "distance": 200.0,
+      "avg_hr": 171.2,
+      "avg_cadence": 169,
+      "avg_watts": 309.2
+     },
+     {
+      "elapsed_time": 78,
+      "moving_time": 79,
+      "distance": 400.0,
+      "avg_hr": 179.5,
+      "avg_cadence": 185,
+      "avg_watts": 507.6
+     },
+     {
+      "elapsed_time": 75,
+      "moving_time": 75,
+      "distance": 200.0,
+      "avg_hr": 173.8,
+      "avg_cadence": 168,
+      "avg_watts": 324.0
+     },
+     {
+      "elapsed_time": 78,
+      "moving_time": 78,
+      "distance": 400.0,
+      "avg_hr": 180.5,
+      "avg_cadence": 186,
+      "avg_watts": 513.0
+     },
+     {
+      "elapsed_time": 79,
+      "moving_time": 79,
+      "distance": 200.0,
+      "avg_hr": 173.2,
+      "avg_cadence": 168,
+      "avg_watts": 309.2
+     },
+     {
+      "elapsed_time": 76,
+      "moving_time": 76,
+      "distance": 400.0,
+      "avg_hr": 181.6,
+      "avg_cadence": 186,
+      "avg_watts": 505.5
+     },
+     {
+      "elapsed_time": 82,
+      "moving_time": 82,
+      "distance": 200.0,
+      "avg_hr": 173.4,
+      "avg_cadence": 167,
+      "avg_watts": 307.2
+     },
+     {
+      "elapsed_time": 77,
+      "moving_time": 77,
+      "distance": 400.0,
+      "avg_hr": 181.4,
+      "avg_cadence": 187,
+      "avg_watts": 501.1
+     },
+     {
+      "elapsed_time": 72,
+      "moving_time": 72,
+      "distance": 200.0,
+      "avg_hr": 176.5,
+      "avg_cadence": 171,
+      "avg_watts": 328.2
+     },
+     {
+      "elapsed_time": 823,
+      "moving_time": 313,
+      "distance": 1000.0,
+      "avg_hr": 150.5,
+      "avg_cadence": 182,
+      "avg_watts": 388.3
+     },
+     {
+      "elapsed_time": 305,
+      "moving_time": 305,
+      "distance": 1000.0,
+      "avg_hr": 160.3,
+      "avg_cadence": 181,
+      "avg_watts": 390.1
+     },
+     {
+      "elapsed_time": 299,
+      "moving_time": 299,
+      "distance": 1000.0,
+      "avg_hr": 160.3,
+      "avg_cadence": 181,
+      "avg_watts": 382.3
+     },
+     {
+      "elapsed_time": 302,
+      "moving_time": 293,
+      "distance": 1000.0,
+      "avg_hr": 157.8,
+      "avg_cadence": 182,
+      "avg_watts": 373.6
+     },
+     {
+      "elapsed_time": 282,
+      "moving_time": 282,
+      "distance": 1000.0,
+      "avg_hr": 155.6,
+      "avg_cadence": 182,
+      "avg_watts": 361.7
+     },
+     {
+      "elapsed_time": 291,
+      "moving_time": 291,
+      "distance": 1000.0,
+      "avg_hr": 161.8,
+      "avg_cadence": 181,
+      "avg_watts": 386.4
+     },
+     {
+      "elapsed_time": 286,
+      "moving_time": 286,
+      "distance": 1000.0,
+      "avg_hr": 163.1,
+      "avg_cadence": 180,
+      "avg_watts": 381.4
+     },
+     {
+      "elapsed_time": 84,
+      "moving_time": 84,
+      "distance": 303.17,
+      "avg_hr": 159.2,
+      "avg_cadence": 179,
+      "avg_watts": 366.2
+     }
+    ]
+   }
+  }
+ ]
+}
