@@ -1,0 +1,168 @@
+{
+ "activities": [
+  {
+   "id": "21225391891",
+   "name": "Course à pied le midi",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-04T12:04:20",
+   "summary": {
+    "distance": 14642.6,
+    "moving_time": 3802,
+    "elapsed_time": 4225,
+    "elevation_gain": 69.0,
+    "avg_speed": 3.851,
+    "max_speed": 5.2,
+    "avg_cadence": 89.6,
+    "relative_effort": 135.0,
+    "total_calories": 1012.0,
+    "kudos_count": 0,
+    "achievement_count": 17,
+    "pr_count": 14
+   },
+   "performance": {
+    "average_heartrate": 157.8,
+    "max_heartrate": 179.0,
+    "average_watts": 420.7,
+    "laps": [
+     {
+      "elapsed_time": 318,
+      "moving_time": 318,
+      "distance": 1000.0,
+      "avg_hr": 127.2,
+      "avg_cadence": 180,
+      "avg_watts": 386.6
+     },
+     {
+      "elapsed_time": 298,
+      "moving_time": 298,
+      "distance": 1000.0,
+      "avg_hr": 139.3,
+      "avg_cadence": 182,
+      "avg_watts": 385.1
+     },
+     {
+      "elapsed_time": 305,
+      "moving_time": 305,
+      "distance": 1000.0,
+      "avg_hr": 143.1,
+      "avg_cadence": 180,
+      "avg_watts": 395.6
+     },
+     {
+      "elapsed_time": 36,
+      "moving_time": 37,
+      "distance": 121.77,
+      "avg_hr": 145.1,
+      "avg_cadence": 179,
+      "avg_watts": 361.7
+     },
+     {
+      "elapsed_time": 180,
+      "moving_time": 180,
+      "distance": 797.65,
+      "avg_hr": 163.4,
+      "avg_cadence": 183,
+      "avg_watts": 449.1
+     },
+     {
+      "elapsed_time": 240,
+      "moving_time": 240,
+      "distance": 961.67,
+      "avg_hr": 163.7,
+      "avg_cadence": 179,
+      "avg_watts": 426.0
+     },
+     {
+      "elapsed_time": 180,
+      "moving_time": 180,
+      "distance": 810.23,
+      "avg_hr": 169.6,
+      "avg_cadence": 181,
+      "avg_watts": 462.2
+     },
+     {
+      "elapsed_time": 240,
+      "moving_time": 240,
+      "distance": 967.15,
+      "avg_hr": 164.8,
+      "avg_cadence": 176,
+      "avg_watts": 416.7
+     },
+     {
+      "elapsed_time": 180,
+      "moving_time": 180,
+      "distance": 815.49,
+      "avg_hr": 172.7,
+      "avg_cadence": 179,
+      "avg_watts": 458.6
+     },
+     {
+      "elapsed_time": 240,
+      "moving_time": 240,
+      "distance": 963.84,
+      "avg_hr": 168.9,
+      "avg_cadence": 176,
+      "avg_watts": 429.1
+     },
+     {
+      "elapsed_time": 180,
+      "moving_time": 180,
+      "distance": 815.33,
+      "avg_hr": 173.7,
+      "avg_cadence": 180,
+      "avg_watts": 471.5
+     },
+     {
+      "elapsed_time": 240,
+      "moving_time": 240,
+      "distance": 960.27,
+      "avg_hr": 166.9,
+      "avg_cadence": 178,
+      "avg_watts": 416.1
+     },
+     {
+      "elapsed_time": 180,
+      "moving_time": 180,
+      "distance": 826.19,
+      "avg_hr": 174.7,
+      "avg_cadence": 183,
+      "avg_watts": 450.5
+     },
+     {
+      "elapsed_time": 240,
+      "moving_time": 240,
+      "distance": 966.6,
+      "avg_hr": 169.4,
+      "avg_cadence": 178,
+      "avg_watts": 414.9
+     },
+     {
+      "elapsed_time": 290,
+      "moving_time": 279,
+      "distance": 1000.0,
+      "avg_hr": 160.2,
+      "avg_cadence": 179,
+      "avg_watts": 406.7
+     },
+     {
+      "elapsed_time": 278,
+      "moving_time": 279,
+      "distance": 1000.0,
+      "avg_hr": 156.5,
+      "avg_cadence": 178,
+      "avg_watts": 407.0
+     },
+     {
+      "elapsed_time": 599,
+      "moving_time": 186,
+      "distance": 636.41,
+      "avg_hr": 144.5,
+      "avg_cadence": 178,
+      "avg_watts": 449.3
+     }
+    ]
+   }
+  }
+ ]
+}
