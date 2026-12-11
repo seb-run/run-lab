@@ -1,0 +1,120 @@
+{
+ "activities": [
+  {
+   "id": "21307222840",
+   "name": "Course à pied le midi",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-11T11:48:42",
+   "summary": {
+    "distance": 10099.3,
+    "moving_time": 2847,
+    "elapsed_time": 2847,
+    "elevation_gain": 85.0,
+    "avg_speed": 3.547,
+    "max_speed": 4.44,
+    "avg_cadence": 89.7,
+    "relative_effort": 86.0,
+    "total_calories": 734.0,
+    "kudos_count": 0,
+    "achievement_count": 6,
+    "pr_count": 0
+   },
+   "performance": {
+    "average_heartrate": 153.8,
+    "max_heartrate": 174.0,
+    "average_watts": 403.5,
+    "laps": [
+     {
+      "elapsed_time": 298,
+      "moving_time": 298,
+      "distance": 1000.0,
+      "avg_hr": 134.0,
+      "avg_cadence": 181,
+      "avg_watts": 420.5
+     },
+     {
+      "elapsed_time": 286,
+      "moving_time": 286,
+      "distance": 1000.0,
+      "avg_hr": 146.8,
+      "avg_cadence": 182,
+      "avg_watts": 416.3
+     },
+     {
+      "elapsed_time": 275,
+      "moving_time": 275,
+      "distance": 1000.0,
+      "avg_hr": 148.8,
+      "avg_cadence": 182,
+      "avg_watts": 390.2
+     },
+     {
+      "elapsed_time": 272,
+      "moving_time": 272,
+      "distance": 1000.0,
+      "avg_hr": 148.5,
+      "avg_cadence": 181,
+      "avg_watts": 395.7
+     },
+     {
+      "elapsed_time": 290,
+      "moving_time": 291,
+      "distance": 1000.0,
+      "avg_hr": 151.6,
+      "avg_cadence": 178,
+      "avg_watts": 396.1
+     },
+     {
+      "elapsed_time": 285,
+      "moving_time": 285,
+      "distance": 1000.0,
+      "avg_hr": 155.2,
+      "avg_cadence": 177,
+      "avg_watts": 378.2
+     },
+     {
+      "elapsed_time": 286,
+      "moving_time": 286,
+      "distance": 1000.0,
+      "avg_hr": 161.7,
+      "avg_cadence": 179,
+      "avg_watts": 411.5
+     },
+     {
+      "elapsed_time": 283,
+      "moving_time": 283,
+      "distance": 1000.0,
+      "avg_hr": 164.3,
+      "avg_cadence": 178,
+      "avg_watts": 414.5
+     },
+     {
+      "elapsed_time": 266,
+      "moving_time": 267,
+      "distance": 1000.0,
+      "avg_hr": 164.0,
+      "avg_cadence": 178,
+      "avg_watts": 405.4
+     },
+     {
+      "elapsed_time": 276,
+      "moving_time": 276,
+      "distance": 1000.0,
+      "avg_hr": 163.6,
+      "avg_cadence": 178,
+      "avg_watts": 405.6
+     },
+     {
+      "elapsed_time": 29,
+      "moving_time": 29,
+      "distance": 99.35,
+      "avg_hr": 161.4,
+      "avg_cadence": 176,
+      "avg_watts": 403.1
+     }
+    ]
+   }
+  }
+ ]
+}
