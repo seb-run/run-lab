@@ -1,0 +1,184 @@
+{
+ "activities": [
+  {
+   "id": "21356094438",
+   "name": "#216 : 2 x 17’",
+   "description": "Allure seuil",
+   "sport_type": "Run",
+   "start_local": "2026-12-15T16:43:00",
+   "summary": {
+    "distance": 16004.1,
+    "moving_time": 4171,
+    "elapsed_time": 4299,
+    "elevation_gain": 55.0,
+    "avg_speed": 3.837,
+    "max_speed": 4.9,
+    "avg_cadence": 88.7,
+    "relative_effort": 200.0,
+    "total_calories": 1149.0,
+    "kudos_count": 22,
+    "achievement_count": 1,
+    "pr_count": 1
+   },
+   "performance": {
+    "average_heartrate": 166.2,
+    "max_heartrate": 184.0,
+    "average_watts": 422.3,
+    "laps": [
+     {
+      "elapsed_time": 285,
+      "moving_time": 285,
+      "distance": 1000.0,
+      "avg_hr": 143.2,
+      "avg_cadence": 179,
+      "avg_watts": 399.1
+     },
+     {
+      "elapsed_time": 286,
+      "moving_time": 286,
+      "distance": 1000.0,
+      "avg_hr": 152.7,
+      "avg_cadence": 179,
+      "avg_watts": 383.2
+     },
+     {
+      "elapsed_time": 289,
+      "moving_time": 289,
+      "distance": 1000.0,
+      "avg_hr": 154.6,
+      "avg_cadence": 177,
+      "avg_watts": 375.7
+     },
+     {
+      "elapsed_time": 38,
+      "moving_time": 39,
+      "distance": 136.24,
+      "avg_hr": 158.2,
+      "avg_cadence": 177,
+      "avg_watts": 381.0
+     },
+     {
+      "elapsed_time": 233,
+      "moving_time": 233,
+      "distance": 1000.0,
+      "avg_hr": 170.5,
+      "avg_cadence": 181,
+      "avg_watts": 431.6
+     },
+     {
+      "elapsed_time": 236,
+      "moving_time": 237,
+      "distance": 1000.0,
+      "avg_hr": 175.1,
+      "avg_cadence": 177,
+      "avg_watts": 451.7
+     },
+     {
+      "elapsed_time": 233,
+      "moving_time": 233,
+      "distance": 1000.0,
+      "avg_hr": 174.1,
+      "avg_cadence": 178,
+      "avg_watts": 429.2
+     },
+     {
+      "elapsed_time": 232,
+      "moving_time": 233,
+      "distance": 1000.0,
+      "avg_hr": 176.2,
+      "avg_cadence": 177,
+      "avg_watts": 440.9
+     },
+     {
+      "elapsed_time": 84,
+      "moving_time": 84,
+      "distance": 358.38,
+      "avg_hr": 178.3,
+      "avg_cadence": 177,
+      "avg_watts": 456.4
+     },
+     {
+      "elapsed_time": 308,
+      "moving_time": 180,
+      "distance": 595.46,
+      "avg_hr": 153.4,
+      "avg_cadence": 175,
+      "avg_watts": 403.3
+     },
+     {
+      "elapsed_time": 229,
+      "moving_time": 229,
+      "distance": 1000.0,
+      "avg_hr": 173.2,
+      "avg_cadence": 179,
+      "avg_watts": 459.6
+     },
+     {
+      "elapsed_time": 234,
+      "moving_time": 234,
+      "distance": 1000.0,
+      "avg_hr": 178.3,
+      "avg_cadence": 177,
+      "avg_watts": 454.1
+     },
+     {
+      "elapsed_time": 234,
+      "moving_time": 235,
+      "distance": 1000.0,
+      "avg_hr": 179.2,
+      "avg_cadence": 177,
+      "avg_watts": 474.0
+     },
+     {
+      "elapsed_time": 229,
+      "moving_time": 229,
+      "distance": 1000.0,
+      "avg_hr": 178.7,
+      "avg_cadence": 179,
+      "avg_watts": 459.8
+     },
+     {
+      "elapsed_time": 94,
+      "moving_time": 94,
+      "distance": 411.37,
+      "avg_hr": 181.6,
+      "avg_cadence": 181,
+      "avg_watts": 471.8
+     },
+     {
+      "elapsed_time": 295,
+      "moving_time": 295,
+      "distance": 1000.0,
+      "avg_hr": 165.9,
+      "avg_cadence": 176,
+      "avg_watts": 404.9
+     },
+     {
+      "elapsed_time": 303,
+      "moving_time": 303,
+      "distance": 1000.0,
+      "avg_hr": 161.0,
+      "avg_cadence": 175,
+      "avg_watts": 387.8
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 300,
+      "distance": 1000.0,
+      "avg_hr": 161.8,
+      "avg_cadence": 175,
+      "avg_watts": 411.5
+     },
+     {
+      "elapsed_time": 152,
+      "moving_time": 152,
+      "distance": 502.62,
+      "avg_hr": 160.8,
+      "avg_cadence": 175,
+      "avg_watts": 393.8
+     }
+    ]
+   }
+  }
+ ]
+}
