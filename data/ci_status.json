@@ -1,20 +1,20 @@
 {
  "garmin": {
   "ok": true,
-  "at": "2026-12-16T01:34:21",
+  "at": "2026-12-16T16:19:11",
   "message": "0 fichier(s), 5 course(s) vues",
-  "last_ok": "2026-12-16T01:34:21"
+  "last_ok": "2026-12-16T16:19:11"
  },
  "coach": {
   "ok": false,
-  "at": "2026-12-15T16:56:56",
-  "message": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3s6aUtkH2AVuZzeq57q'}",
+  "at": "2026-12-16T16:19:19",
+  "message": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci5i38L9sFkrpG777rVFN'}",
   "last_ok": "2026-11-04T13:18:03"
  },
  "debrief": {
   "ok": false,
-  "at": "2026-12-16T01:34:27",
-  "message": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4YZVjS6E7L4meMC9pSD'}",
+  "at": "2026-12-16T16:19:20",
+  "message": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci5i3Cskkwd9HF1hR66tJ'}",
   "last_ok": "2026-11-01T17:28:44"
  },
  "coach_validate": {
