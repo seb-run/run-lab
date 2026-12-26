@@ -1,0 +1,928 @@
+{
+ "activities": [
+  {
+   "id": "21356094438",
+   "name": "#216 : 2 x 17’",
+   "description": "Allure seuil",
+   "sport_type": "Run",
+   "start_local": "2026-12-15T16:43:00",
+   "summary": {
+    "distance": 16004.1,
+    "moving_time": 4171,
+    "elapsed_time": 4299,
+    "elevation_gain": 55.0,
+    "avg_speed": 3.837,
+    "max_speed": 4.9,
+    "avg_cadence": 88.7,
+    "relative_effort": 200.0,
+    "total_calories": 1149.0,
+    "kudos_count": 34,
+    "achievement_count": 1,
+    "pr_count": 1
+   },
+   "performance": {
+    "average_heartrate": 166.2,
+    "max_heartrate": 184.0,
+    "average_watts": 422.3,
+    "laps": [
+     {
+      "elapsed_time": 285,
+      "moving_time": 285,
+      "distance": 1000.0,
+      "avg_hr": 143.2,
+      "avg_cadence": 179,
+      "avg_watts": 399.1
+     },
+     {
+      "elapsed_time": 286,
+      "moving_time": 286,
+      "distance": 1000.0,
+      "avg_hr": 152.7,
+      "avg_cadence": 179,
+      "avg_watts": 383.2
+     },
+     {
+      "elapsed_time": 289,
+      "moving_time": 289,
+      "distance": 1000.0,
+      "avg_hr": 154.6,
+      "avg_cadence": 177,
+      "avg_watts": 375.7
+     },
+     {
+      "elapsed_time": 38,
+      "moving_time": 39,
+      "distance": 136.24,
+      "avg_hr": 158.2,
+      "avg_cadence": 177,
+      "avg_watts": 381.0
+     },
+     {
+      "elapsed_time": 233,
+      "moving_time": 233,
+      "distance": 1000.0,
+      "avg_hr": 170.5,
+      "avg_cadence": 181,
+      "avg_watts": 431.6
+     },
+     {
+      "elapsed_time": 236,
+      "moving_time": 237,
+      "distance": 1000.0,
+      "avg_hr": 175.1,
+      "avg_cadence": 177,
+      "avg_watts": 451.7
+     },
+     {
+      "elapsed_time": 233,
+      "moving_time": 233,
+      "distance": 1000.0,
+      "avg_hr": 174.1,
+      "avg_cadence": 178,
+      "avg_watts": 429.2
+     },
+     {
+      "elapsed_time": 232,
+      "moving_time": 233,
+      "distance": 1000.0,
+      "avg_hr": 176.2,
+      "avg_cadence": 177,
+      "avg_watts": 440.9
+     },
+     {
+      "elapsed_time": 84,
+      "moving_time": 84,
+      "distance": 358.38,
+      "avg_hr": 178.3,
+      "avg_cadence": 177,
+      "avg_watts": 456.4
+     },
+     {
+      "elapsed_time": 308,
+      "moving_time": 180,
+      "distance": 595.46,
+      "avg_hr": 153.4,
+      "avg_cadence": 175,
+      "avg_watts": 403.3
+     },
+     {
+      "elapsed_time": 229,
+      "moving_time": 229,
+      "distance": 1000.0,
+      "avg_hr": 173.2,
+      "avg_cadence": 179,
+      "avg_watts": 459.6
+     },
+     {
+      "elapsed_time": 234,
+      "moving_time": 234,
+      "distance": 1000.0,
+      "avg_hr": 178.3,
+      "avg_cadence": 177,
+      "avg_watts": 454.1
+     },
+     {
+      "elapsed_time": 234,
+      "moving_time": 235,
+      "distance": 1000.0,
+      "avg_hr": 179.2,
+      "avg_cadence": 177,
+      "avg_watts": 474.0
+     },
+     {
+      "elapsed_time": 229,
+      "moving_time": 229,
+      "distance": 1000.0,
+      "avg_hr": 178.7,
+      "avg_cadence": 179,
+      "avg_watts": 459.8
+     },
+     {
+      "elapsed_time": 94,
+      "moving_time": 94,
+      "distance": 411.37,
+      "avg_hr": 181.6,
+      "avg_cadence": 181,
+      "avg_watts": 471.8
+     },
+     {
+      "elapsed_time": 295,
+      "moving_time": 295,
+      "distance": 1000.0,
+      "avg_hr": 165.9,
+      "avg_cadence": 176,
+      "avg_watts": 404.9
+     },
+     {
+      "elapsed_time": 303,
+      "moving_time": 303,
+      "distance": 1000.0,
+      "avg_hr": 161.0,
+      "avg_cadence": 175,
+      "avg_watts": 387.8
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 300,
+      "distance": 1000.0,
+      "avg_hr": 161.8,
+      "avg_cadence": 175,
+      "avg_watts": 411.5
+     },
+     {
+      "elapsed_time": 152,
+      "moving_time": 152,
+      "distance": 502.62,
+      "avg_hr": 160.8,
+      "avg_cadence": 175,
+      "avg_watts": 393.8
+     }
+    ]
+   }
+  },
+  {
+   "id": "21387488466",
+   "name": "#217 : footing avec Laura & Louis",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-18T12:31:16",
+   "summary": {
+    "distance": 10758.7,
+    "moving_time": 3337,
+    "elapsed_time": 3482,
+    "elevation_gain": 65.0,
+    "avg_speed": 3.224,
+    "max_speed": 5.78,
+    "avg_cadence": 90.2,
+    "relative_effort": 77.0,
+    "total_calories": 806.0,
+    "kudos_count": 27,
+    "achievement_count": 0,
+    "pr_count": 0
+   },
+   "performance": {
+    "average_heartrate": 147.6,
+    "max_heartrate": 176.0,
+    "average_watts": 350.3,
+    "laps": [
+     {
+      "elapsed_time": 348,
+      "moving_time": 344,
+      "distance": 1000.0,
+      "avg_hr": 145.7,
+      "avg_cadence": 183,
+      "avg_watts": 346.0
+     },
+     {
+      "elapsed_time": 327,
+      "moving_time": 327,
+      "distance": 1000.0,
+      "avg_hr": 134.6,
+      "avg_cadence": 182,
+      "avg_watts": 325.8
+     },
+     {
+      "elapsed_time": 334,
+      "moving_time": 317,
+      "distance": 1000.0,
+      "avg_hr": 142.2,
+      "avg_cadence": 184,
+      "avg_watts": 366.3
+     },
+     {
+      "elapsed_time": 314,
+      "moving_time": 314,
+      "distance": 1000.0,
+      "avg_hr": 147.6,
+      "avg_cadence": 182,
+      "avg_watts": 358.2
+     },
+     {
+      "elapsed_time": 353,
+      "moving_time": 308,
+      "distance": 1000.0,
+      "avg_hr": 146.7,
+      "avg_cadence": 180,
+      "avg_watts": 350.8
+     },
+     {
+      "elapsed_time": 284,
+      "moving_time": 284,
+      "distance": 1000.0,
+      "avg_hr": 151.0,
+      "avg_cadence": 180,
+      "avg_watts": 362.4
+     },
+     {
+      "elapsed_time": 294,
+      "moving_time": 294,
+      "distance": 1000.0,
+      "avg_hr": 153.0,
+      "avg_cadence": 179,
+      "avg_watts": 355.7
+     },
+     {
+      "elapsed_time": 293,
+      "moving_time": 293,
+      "distance": 1000.0,
+      "avg_hr": 156.9,
+      "avg_cadence": 180,
+      "avg_watts": 379.1
+     },
+     {
+      "elapsed_time": 324,
+      "moving_time": 313,
+      "distance": 1000.0,
+      "avg_hr": 148.1,
+      "avg_cadence": 177,
+      "avg_watts": 329.2
+     },
+     {
+      "elapsed_time": 311,
+      "moving_time": 311,
+      "distance": 1000.0,
+      "avg_hr": 151.8,
+      "avg_cadence": 179,
+      "avg_watts": 337.0
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 234,
+      "distance": 758.68,
+      "avg_hr": 148.8,
+      "avg_cadence": 177,
+      "avg_watts": 346.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "21419599116",
+   "name": "#218 : brushing mort 💨🌧️🌧️🌊",
+   "description": "Angélique CAUCHY vraie tempête chez toi 😅",
+   "sport_type": "Run",
+   "start_local": "2026-12-21T12:28:46",
+   "summary": {
+    "distance": 13006.8,
+    "moving_time": 3892,
+    "elapsed_time": 4038,
+    "elevation_gain": 62.0,
+    "avg_speed": 3.342,
+    "max_speed": 4.18,
+    "avg_cadence": 88.9,
+    "relative_effort": 103.0,
+    "total_calories": 954.0,
+    "kudos_count": 24,
+    "achievement_count": 1,
+    "pr_count": 1
+   },
+   "performance": {
+    "average_heartrate": 151.5,
+    "max_heartrate": 179.0,
+    "average_watts": 391.6,
+    "laps": [
+     {
+      "elapsed_time": 307,
+      "moving_time": 307,
+      "distance": 1000.0,
+      "avg_hr": 126.9,
+      "avg_cadence": 179,
+      "avg_watts": 390.7
+     },
+     {
+      "elapsed_time": 307,
+      "moving_time": 307,
+      "distance": 1000.0,
+      "avg_hr": 137.6,
+      "avg_cadence": 178,
+      "avg_watts": 384.3
+     },
+     {
+      "elapsed_time": 299,
+      "moving_time": 299,
+      "distance": 1000.0,
+      "avg_hr": 146.9,
+      "avg_cadence": 179,
+      "avg_watts": 408.2
+     },
+     {
+      "elapsed_time": 294,
+      "moving_time": 294,
+      "distance": 1000.0,
+      "avg_hr": 154.2,
+      "avg_cadence": 178,
+      "avg_watts": 419.7
+     },
+     {
+      "elapsed_time": 298,
+      "moving_time": 298,
+      "distance": 1000.0,
+      "avg_hr": 155.3,
+      "avg_cadence": 179,
+      "avg_watts": 414.3
+     },
+     {
+      "elapsed_time": 288,
+      "moving_time": 288,
+      "distance": 1000.0,
+      "avg_hr": 153.9,
+      "avg_cadence": 179,
+      "avg_watts": 401.0
+     },
+     {
+      "elapsed_time": 296,
+      "moving_time": 296,
+      "distance": 1000.0,
+      "avg_hr": 156.0,
+      "avg_cadence": 177,
+      "avg_watts": 384.0
+     },
+     {
+      "elapsed_time": 292,
+      "moving_time": 292,
+      "distance": 1000.0,
+      "avg_hr": 156.6,
+      "avg_cadence": 178,
+      "avg_watts": 383.9
+     },
+     {
+      "elapsed_time": 295,
+      "moving_time": 295,
+      "distance": 1000.0,
+      "avg_hr": 160.1,
+      "avg_cadence": 178,
+      "avg_watts": 387.4
+     },
+     {
+      "elapsed_time": 320,
+      "moving_time": 295,
+      "distance": 1000.0,
+      "avg_hr": 157.8,
+      "avg_cadence": 179,
+      "avg_watts": 377.3
+     },
+     {
+      "elapsed_time": 440,
+      "moving_time": 320,
+      "distance": 1000.0,
+      "avg_hr": 158.2,
+      "avg_cadence": 174,
+      "avg_watts": 388.8
+     },
+     {
+      "elapsed_time": 298,
+      "moving_time": 298,
+      "distance": 1000.0,
+      "avg_hr": 152.7,
+      "avg_cadence": 178,
+      "avg_watts": 371.0
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 300,
+      "distance": 1000.0,
+      "avg_hr": 154.5,
+      "avg_cadence": 176,
+      "avg_watts": 381.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "21430365508",
+   "name": "#219 : balade landaise",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-22T11:51:25",
+   "summary": {
+    "distance": 9226.2,
+    "moving_time": 2642,
+    "elapsed_time": 2642,
+    "elevation_gain": 33.0,
+    "avg_speed": 3.492,
+    "max_speed": 4.04,
+    "avg_cadence": 88.9,
+    "relative_effort": 67.0,
+    "total_calories": 660.0,
+    "kudos_count": 20,
+    "achievement_count": 0,
+    "pr_count": 0
+   },
+   "performance": {
+    "average_heartrate": 149.7,
+    "max_heartrate": 163.0,
+    "average_watts": 385.3,
+    "laps": [
+     {
+      "elapsed_time": 293,
+      "moving_time": 293,
+      "distance": 1000.0,
+      "avg_hr": 142.2,
+      "avg_cadence": 179,
+      "avg_watts": 405.7
+     },
+     {
+      "elapsed_time": 294,
+      "moving_time": 294,
+      "distance": 1000.0,
+      "avg_hr": 146.0,
+      "avg_cadence": 179,
+      "avg_watts": 384.9
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 300,
+      "distance": 1000.0,
+      "avg_hr": 142.8,
+      "avg_cadence": 178,
+      "avg_watts": 396.0
+     },
+     {
+      "elapsed_time": 288,
+      "moving_time": 288,
+      "distance": 1000.0,
+      "avg_hr": 145.3,
+      "avg_cadence": 178,
+      "avg_watts": 414.6
+     },
+     {
+      "elapsed_time": 284,
+      "moving_time": 284,
+      "distance": 1000.0,
+      "avg_hr": 148.3,
+      "avg_cadence": 179,
+      "avg_watts": 362.0
+     },
+     {
+      "elapsed_time": 283,
+      "moving_time": 284,
+      "distance": 1000.0,
+      "avg_hr": 152.5,
+      "avg_cadence": 177,
+      "avg_watts": 353.6
+     },
+     {
+      "elapsed_time": 282,
+      "moving_time": 282,
+      "distance": 1000.0,
+      "avg_hr": 156.9,
+      "avg_cadence": 177,
+      "avg_watts": 401.3
+     },
+     {
+      "elapsed_time": 279,
+      "moving_time": 279,
+      "distance": 1000.0,
+      "avg_hr": 155.1,
+      "avg_cadence": 177,
+      "avg_watts": 375.6
+     },
+     {
+      "elapsed_time": 277,
+      "moving_time": 277,
+      "distance": 1000.0,
+      "avg_hr": 157.2,
+      "avg_cadence": 178,
+      "avg_watts": 374.0
+     },
+     {
+      "elapsed_time": 63,
+      "moving_time": 63,
+      "distance": 226.18,
+      "avg_hr": 157.8,
+      "avg_cadence": 179,
+      "avg_watts": 376.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "21442187183",
+   "name": "#220 : les balades continuent",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-23T11:49:38",
+   "summary": {
+    "distance": 10232.9,
+    "moving_time": 3206,
+    "elapsed_time": 3368,
+    "elevation_gain": 34.0,
+    "avg_speed": 3.192,
+    "max_speed": 4.16,
+    "avg_cadence": 88.8,
+    "relative_effort": 47.0,
+    "total_calories": 728.0,
+    "kudos_count": 20,
+    "achievement_count": 2,
+    "pr_count": 0
+   },
+   "performance": {
+    "average_heartrate": 139.2,
+    "max_heartrate": 158.0,
+    "average_watts": 361.5,
+    "laps": [
+     {
+      "elapsed_time": 355,
+      "moving_time": 355,
+      "distance": 1000.0,
+      "avg_hr": 117.6,
+      "avg_cadence": 182,
+      "avg_watts": 331.8
+     },
+     {
+      "elapsed_time": 350,
+      "moving_time": 350,
+      "distance": 1000.0,
+      "avg_hr": 125.6,
+      "avg_cadence": 180,
+      "avg_watts": 313.0
+     },
+     {
+      "elapsed_time": 362,
+      "moving_time": 363,
+      "distance": 1000.0,
+      "avg_hr": 128.1,
+      "avg_cadence": 175,
+      "avg_watts": 319.6
+     },
+     {
+      "elapsed_time": 300,
+      "moving_time": 300,
+      "distance": 1000.0,
+      "avg_hr": 140.6,
+      "avg_cadence": 177,
+      "avg_watts": 370.4
+     },
+     {
+      "elapsed_time": 312,
+      "moving_time": 312,
+      "distance": 1000.0,
+      "avg_hr": 144.5,
+      "avg_cadence": 176,
+      "avg_watts": 373.8
+     },
+     {
+      "elapsed_time": 464,
+      "moving_time": 303,
+      "distance": 1000.0,
+      "avg_hr": 144.7,
+      "avg_cadence": 175,
+      "avg_watts": 370.6
+     },
+     {
+      "elapsed_time": 298,
+      "moving_time": 298,
+      "distance": 1000.0,
+      "avg_hr": 146.1,
+      "avg_cadence": 177,
+      "avg_watts": 374.8
+     },
+     {
+      "elapsed_time": 298,
+      "moving_time": 298,
+      "distance": 1000.0,
+      "avg_hr": 147.7,
+      "avg_cadence": 177,
+      "avg_watts": 379.5
+     },
+     {
+      "elapsed_time": 288,
+      "moving_time": 288,
+      "distance": 1000.0,
+      "avg_hr": 149.8,
+      "avg_cadence": 178,
+      "avg_watts": 393.5
+     },
+     {
+      "elapsed_time": 277,
+      "moving_time": 277,
+      "distance": 1000.0,
+      "avg_hr": 153.6,
+      "avg_cadence": 178,
+      "avg_watts": 406.2
+     },
+     {
+      "elapsed_time": 64,
+      "moving_time": 64,
+      "distance": 232.9,
+      "avg_hr": 154.4,
+      "avg_cadence": 177,
+      "avg_watts": 401.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "21452669252",
+   "name": "#221 : run à deux 🏃🏻‍♀️🏃🏽‍♂️",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-24T10:24:47",
+   "summary": {
+    "distance": 13208.8,
+    "moving_time": 4741,
+    "elapsed_time": 4741,
+    "elevation_gain": 41.0,
+    "avg_speed": 2.786,
+    "max_speed": 3.9,
+    "avg_cadence": 89.4,
+    "relative_effort": 40.0,
+    "total_calories": 970.0,
+    "kudos_count": 30,
+    "achievement_count": 3,
+    "pr_count": 0
+   },
+   "performance": {
+    "average_heartrate": 131.8,
+    "max_heartrate": 152.0,
+    "average_watts": 320.8,
+    "laps": [
+     {
+      "elapsed_time": 401,
+      "moving_time": 401,
+      "distance": 1000.0,
+      "avg_hr": 108.7,
+      "avg_cadence": 179,
+      "avg_watts": 295.5
+     },
+     {
+      "elapsed_time": 387,
+      "moving_time": 387,
+      "distance": 1000.0,
+      "avg_hr": 117.8,
+      "avg_cadence": 178,
+      "avg_watts": 294.0
+     },
+     {
+      "elapsed_time": 391,
+      "moving_time": 391,
+      "distance": 1000.0,
+      "avg_hr": 121.5,
+      "avg_cadence": 177,
+      "avg_watts": 295.9
+     },
+     {
+      "elapsed_time": 335,
+      "moving_time": 335,
+      "distance": 1000.0,
+      "avg_hr": 133.3,
+      "avg_cadence": 179,
+      "avg_watts": 337.9
+     },
+     {
+      "elapsed_time": 339,
+      "moving_time": 339,
+      "distance": 1000.0,
+      "avg_hr": 137.3,
+      "avg_cadence": 180,
+      "avg_watts": 323.0
+     },
+     {
+      "elapsed_time": 353,
+      "moving_time": 353,
+      "distance": 1000.0,
+      "avg_hr": 134.1,
+      "avg_cadence": 178,
+      "avg_watts": 336.2
+     },
+     {
+      "elapsed_time": 335,
+      "moving_time": 335,
+      "distance": 1000.0,
+      "avg_hr": 137.4,
+      "avg_cadence": 182,
+      "avg_watts": 344.3
+     },
+     {
+      "elapsed_time": 360,
+      "moving_time": 361,
+      "distance": 1000.0,
+      "avg_hr": 134.6,
+      "avg_cadence": 178,
+      "avg_watts": 313.9
+     },
+     {
+      "elapsed_time": 337,
+      "moving_time": 337,
+      "distance": 1000.0,
+      "avg_hr": 142.7,
+      "avg_cadence": 177,
+      "avg_watts": 345.8
+     },
+     {
+      "elapsed_time": 356,
+      "moving_time": 356,
+      "distance": 1000.0,
+      "avg_hr": 138.8,
+      "avg_cadence": 176,
+      "avg_watts": 328.6
+     },
+     {
+      "elapsed_time": 328,
+      "moving_time": 329,
+      "distance": 1000.0,
+      "avg_hr": 144.3,
+      "avg_cadence": 182,
+      "avg_watts": 357.3
+     },
+     {
+      "elapsed_time": 353,
+      "moving_time": 353,
+      "distance": 1000.0,
+      "avg_hr": 140.0,
+      "avg_cadence": 182,
+      "avg_watts": 316.1
+     },
+     {
+      "elapsed_time": 386,
+      "moving_time": 387,
+      "distance": 1000.0,
+      "avg_hr": 130.6,
+      "avg_cadence": 178,
+      "avg_watts": 299.9
+     },
+     {
+      "elapsed_time": 77,
+      "moving_time": 77,
+      "distance": 208.78,
+      "avg_hr": 132.9,
+      "avg_cadence": 180,
+      "avg_watts": 315.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "21473977180",
+   "name": "#222 : 3km sur le sable",
+   "description": "",
+   "sport_type": "Run",
+   "start_local": "2026-12-26T10:53:38",
+   "summary": {
+    "distance": 12015.4,
+    "moving_time": 3749,
+    "elapsed_time": 3749,
+    "elevation_gain": 72.0,
+    "avg_speed": 3.205,
+    "max_speed": 4.88,
+    "avg_cadence": 88.9,
+    "relative_effort": 100.0,
+    "total_calories": 890.0,
+    "kudos_count": 0,
+    "achievement_count": 5,
+    "pr_count": 1
+   },
+   "performance": {
+    "average_heartrate": 151.0,
+    "max_heartrate": 176.0,
+    "average_watts": 368.9,
+    "laps": [
+     {
+      "elapsed_time": 299,
+      "moving_time": 299,
+      "distance": 1000.0,
+      "avg_hr": 135.0,
+      "avg_cadence": 179,
+      "avg_watts": 407.3
+     },
+     {
+      "elapsed_time": 288,
+      "moving_time": 288,
+      "distance": 1000.0,
+      "avg_hr": 151.1,
+      "avg_cadence": 180,
+      "avg_watts": 381.6
+     },
+     {
+      "elapsed_time": 320,
+      "moving_time": 320,
+      "distance": 1000.0,
+      "avg_hr": 156.7,
+      "avg_cadence": 178,
+      "avg_watts": 354.9
+     },
+     {
+      "elapsed_time": 341,
+      "moving_time": 341,
+      "distance": 1000.0,
+      "avg_hr": 157.7,
+      "avg_cadence": 179,
+      "avg_watts": 340.8
+     },
+     {
+      "elapsed_time": 348,
+      "moving_time": 349,
+      "distance": 1000.0,
+      "avg_hr": 155.7,
+      "avg_cadence": 178,
+      "avg_watts": 329.3
+     },
+     {
+      "elapsed_time": 314,
+      "moving_time": 314,
+      "distance": 1000.0,
+      "avg_hr": 159.3,
+      "avg_cadence": 176,
+      "avg_watts": 383.3
+     },
+     {
+      "elapsed_time": 301,
+      "moving_time": 301,
+      "distance": 1000.0,
+      "avg_hr": 155.6,
+      "avg_cadence": 178,
+      "avg_watts": 382.0
+     },
+     {
+      "elapsed_time": 306,
+      "moving_time": 306,
+      "distance": 1000.0,
+      "avg_hr": 149.3,
+      "avg_cadence": 178,
+      "avg_watts": 364.9
+     },
+     {
+      "elapsed_time": 299,
+      "moving_time": 299,
+      "distance": 1000.0,
+      "avg_hr": 153.5,
+      "avg_cadence": 177,
+      "avg_watts": 384.6
+     },
+     {
+      "elapsed_time": 302,
+      "moving_time": 302,
+      "distance": 1000.0,
+      "avg_hr": 149.6,
+      "avg_cadence": 177,
+      "avg_watts": 373.9
+     },
+     {
+      "elapsed_time": 302,
+      "moving_time": 302,
+      "distance": 1000.0,
+      "avg_hr": 146.0,
+      "avg_cadence": 176,
+      "avg_watts": 371.1
+     },
+     {
+      "elapsed_time": 321,
+      "moving_time": 321,
+      "distance": 1000.0,
+      "avg_hr": 141.4,
+      "avg_cadence": 177,
+      "avg_watts": 363.7
+     },
+     {
+      "elapsed_time": 4,
+      "moving_time": 4,
+      "distance": 15.43,
+      "avg_hr": 142.3,
+      "avg_cadence": 174,
+      "avg_watts": 359.3
+     }
+    ]
+   }
+  }
+ ]
+}
