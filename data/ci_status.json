@@ -1,9 +1,9 @@
 {
  "garmin": {
   "ok": true,
-  "at": "2027-01-02T11:53:39",
+  "at": "2027-01-02T12:38:54",
   "message": "0 fichier(s), 4 course(s) vues",
-  "last_ok": "2027-01-02T11:53:39"
+  "last_ok": "2027-01-02T12:38:54"
  },
  "coach": {
   "ok": false,
@@ -13,8 +13,8 @@
  },
  "debrief": {
   "ok": false,
-  "at": "2027-01-02T11:53:45",
-  "message": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CidYY7KtqscmeKtVoeWbW'}",
+  "at": "2027-01-02T12:38:59",
+  "message": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CidbzDhwvTBRpG3cTgbSz'}",
   "last_ok": "2026-11-01T17:28:44"
  },
  "coach_validate": {
